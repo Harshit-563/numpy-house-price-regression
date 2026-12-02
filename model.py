@@ -57,8 +57,13 @@ def make_ratio_feature(numerator, denominator, eps=1e-8):
     r = numerator/(denominator+eps)
     return r
 
-# Step 5 - append_column (not yet solved)
-# TODO: implement
+# Step 5 - append_column
+import numpy as np
+
+
+def append_column(X, col):
+  col_2d = np.asarray(col).reshape(-1, 1)
+  return np.hstack((X, col_2d))
 
 # Step 6 - one_hot_encode (not yet solved)
 # TODO: implement
