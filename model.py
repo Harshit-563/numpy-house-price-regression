@@ -115,8 +115,11 @@ def partition_indices(indices, train_ratio, val_ratio):
     a = [train,val,test]
     return a
 
-# Step 12 - subset_xy (not yet solved)
-# TODO: implement
+# Step 12 - subset_xy
+def subset_xy(X, y, indices):
+    X_sub = X[indices]
+    y_sub = y[indices]
+    return X_sub, y_sub
 
 # Step 13 - ols_fit (not yet solved)
 # TODO: implement
